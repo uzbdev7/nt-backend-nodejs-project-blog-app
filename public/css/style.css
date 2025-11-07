@@ -1,0 +1,167 @@
+/* ===== Body & General ===== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom right, #f5f7fa, #c3cfe2);
+  color: #333;
+}
+
+/* ===== Headers ===== */
+h1, h2, h3 {
+  color: #2c3e50;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.5em;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+/* ===== Buttons ===== */
+a.button, button {
+  display: inline-block;
+  padding: 10px 20px;
+  margin-bottom: 15px;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+a.button:hover, button:hover {
+  background: linear-gradient(to right, #2575fc, #6a11cb);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* ===== Blog Cards ===== */
+.blog-card {
+  background: #ffffffcc; /* ozgina shaffoflik */
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+.blog-card h2 {
+  margin-top: 0;
+  color: #34495e;
+}
+
+.blog-card p {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+/* ===== Blog Links ===== */
+.blog-card a {
+  margin-right: 15px;
+  color: #3498db;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.blog-card a:hover {
+  color: #e74c3c;
+  text-decoration: underline;
+}
+
+/* ===== Forms ===== */
+form input[type="text"],
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+  transition: all 0.3s ease;
+}
+
+form input[type="text"]:focus,
+form textarea:focus {
+  border-color: #6a11cb;
+  box-shadow: 0 0 10px rgba(106,17,203,0.3);
+  outline: none;
+}
+
+form label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  display: block;
+}
+
+/* ===== Container ===== */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+/* ===== Footer ===== */
+footer {
+  margin-top: 50px;
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+/* ===== About Page ===== */
+.about-content {
+  background: #ffffffcc;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* ===== Jumbotron ===== */
+.jumbotron {
+  background: linear-gradient(to right, #ffecd2, #fcb69f);
+  padding: 50px 30px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+.jumbotron h1 {
+  color: #e74c3c;
+  font-size: 3em;
+  margin-bottom: 15px;
+}
+
+.jumbotron p {
+  font-size: 1.2em;
+  color: #333;
+}
+
+/* ===== Sidebar ===== */
+.well {
+  background: #ffffffcc;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+

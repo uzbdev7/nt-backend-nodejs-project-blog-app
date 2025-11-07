@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Maqolani tahrirlash - <%= blog.title %></title>
+   <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Maqolani tahrirlash</h1>
+  </header>
+
+  <main>
+    <form action="/blog/edit/<%= blog._id %>" method="POST">
+      <label for="title">Sarlavha:</label><br/>
+      <input type="text" id="title" name="title" value="<%= blog.title %>" required /><br/><br/>
+
+      <label for="content">Matn:</label><br/>
+      <textarea id="content" name="content" rows="10" cols="50" required><%= blog.content %></textarea><br/><br/>
+
+      <button type="submit">Saqlash</button>
+    </form>
+
+    <a href="/blog/<%= blog._id %>">← Orqaga</a>
+  </main>
+</body>
+</html>
